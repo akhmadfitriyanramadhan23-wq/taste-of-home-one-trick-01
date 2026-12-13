@@ -14,6 +14,14 @@ ENTRY = (
 )
 
 
+# The trick worth stealing: rice cooked the day before, kept cold, then
+# fried hard enough that the sweet soy sauce catches at the wok's edges.
+# Fresh rice steams and clumps; yesterday's grains stay separate, toast
+# in the oil, and carry the caramelised kecap manis in dark speckles.
+# The egg goes on last, its white laced and crisp, the yolk still soft
+# enough to sauce the rice when somebody breaks it open at the table.
+
+
 def main() -> None:
     text = ENTRY + "\n"
     try:

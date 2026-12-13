@@ -6,6 +6,14 @@
 
 One home-recipe line: Mom's nasi goreng, yesterday's cold rice fried hard in a blackened wok until the kecap manis caramelizes at the edges, and a lacy fried egg a little brother always tried to steal whole. The program writes the line to `/output/entry.txt`.
 
+## Why yesterday's rice
+
+Cold leftover rice is the whole secret: the grains have dried and firmed
+overnight, so they fry instead of steaming, and the kecap manis can
+caramelise against the hot wok rather than soaking straight through.
+A blackened, well-seasoned wok and a lacy-edged egg finish the plate
+the way it was served at home, no garnish and no shortcuts.
+
 ## Run it
 
 ```sh
